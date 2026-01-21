@@ -1,0 +1,385 @@
+<meta name='viewport' content='width=device-width, initial-scale=1' />
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>C# Fundamentals – Seminar Report</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+
+    <!-- AOS Scroll Animation CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+
+    <!-- Main StyleSheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Noise Grain Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Page Transition Overlay -->
+    <div class="page-curtain">
+        <div>Loading Experience...</div>
+    </div>
+
+    <!-- Top Navigation -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">C#</div>
+                <span>Fundamentals Seminar</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#abstract">Abstract</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#syntax">Syntax</a></li>
+                    <li><a href="#oop">OOP</a></li>
+                    <li><a href="#exceptions">Exceptions</a></li>
+                    <li><a href="#applications">Applications</a></li>
+                    <li><a href="#references">References</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero / Title -->
+        <section id="top" class="two-column" style="position: relative; overflow: hidden;">
+            <canvas id="hero-canvas"></canvas>
+            <div class="hero-intro">
+                <span class="tag">Seminar Report</span>
+                <h1>C# Fundamentals: Introduction to Object‑Oriented Programming</h1>
+                <p>
+                    C# (C‑Sharp) is a modern, type‑safe, object‑oriented language from Microsoft used to build desktop,
+                    web, mobile, cloud, and game applications.
+                    It balances expressive power with readability, making it ideal for both beginners and professional
+                    developers [web:3][web:38].
+                </p>
+                <p class="callout">
+                    In this seminar, participants move from basic syntax to real‑world concepts such as collections,
+                    files, and error handling, using practical examples and hands‑on exercises.
+                </p>
+                <div class="chip-row">
+                    <div class="chip">Beginner Friendly</div>
+                    <div class="chip">Object‑Oriented</div>
+                    <div class="chip">Managed Code</div>
+                    <div class="chip">.NET Ecosystem</div>
+                </div>
+            </div>
+            <div class="hero-panel">
+                <div class="hero-panel-content">
+                    <h3>Execution Flow Overview</h3>
+                    <p>
+                        C# source code is compiled to Intermediate Language (IL), loaded by the Common Language Runtime
+                        (CLR), and executed as managed code with garbage collection and security.
+                    </p>
+                    <ul>
+                        <li>Write C# code in files with <code>.cs</code> extension.</li>
+                        <li>Compile to IL using the C# compiler.</li>
+                        <li>CLR manages memory, type safety, and exceptions.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Abstract & Keywords -->
+        <section id="abstract" data-aos="fade-up">
+            <h2>Abstract</h2>
+            <p>
+                This seminar explains the fundamental concepts of C#, including architecture, features, syntax, data
+                types, control structures, object‑oriented principles, exception handling, and real‑world applications.
+                The aim is to give beginners the confidence to read, write, and debug simple C# programs on their own
+                [web:3][web:38].
+            </p>
+            <p>
+                After completing the seminar, attendees understand how C# fits into the .NET platform, how to design
+                basic classes, and how to structure programs using best practices like clear naming, modular methods,
+                and safe error handling.
+            </p>
+            <h3>Keywords</h3>
+            <div class="keywords">
+                <span>C#</span>
+                <span>.NET Framework</span>
+                <span>.NET Runtime</span>
+                <span>Object‑Oriented Programming</span>
+                <span>CLR</span>
+                <span>Variables</span>
+                <span>Classes</span>
+                <span>Exception Handling</span>
+            </div>
+        </section>
+
+        <!-- Introduction & History -->
+        <section id="intro" data-aos="fade-right">
+            <h2>1–2. Introduction and History</h2>
+            <div class="section-grid">
+                <div>
+                    <h3>1. Introduction</h3>
+                    <p>
+                        C# is a general‑purpose language designed for secure, robust application development on the .NET
+                        platform.
+                        It combines familiar C‑style syntax with high‑level abstractions like properties, events, and
+                        LINQ for working with data [web:3][web:38].
+                    </p>
+                    <p>
+                        C# is widely used in enterprise software, cloud services, web APIs, and game engines like Unity,
+                        which makes learning its fundamentals valuable for many career paths.
+                    </p>
+                </div>
+                <div>
+                    <h3>2. History of C#</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <strong>2000:</strong> Developed by Microsoft as part of the original .NET initiative.
+                        </div>
+                        <div class="timeline-item">
+                            <strong>Anders Hejlsberg:</strong> Led the design, building on experience from Turbo Pascal
+                            and Delphi.
+                        </div>
+                        <div class="timeline-item">
+                            <strong>Standardized:</strong> Approved by ECMA and ISO, making C# an open standard
+                            language.
+                        </div>
+                        <div class="timeline-item">
+                            <strong>Evolution:</strong> Later versions added generics, LINQ, async/await, and pattern
+                            matching, continually modernizing the language [web:3].
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features & .NET Architecture -->
+        <section id="features" data-aos="fade-left">
+            <h2>3–4. Features and .NET Architecture</h2>
+            <div class="section-grid">
+                <div>
+                    <h3>3. Features of C#</h3>
+                    <ul>
+                        <li>Simple, modern syntax with strong typing and clear structure.</li>
+                        <li>Full support for object‑oriented principles: classes, inheritance, polymorphism, and
+                            encapsulation.</li>
+                        <li>Type‑safe design to avoid common memory errors and invalid casts.</li>
+                        <li>Automatic memory management through garbage collection in the CLR.</li>
+                        <li>Rich base class library for collections, I/O, networking, and more.</li>
+                        <li>Language interoperability with other .NET languages such as VB.NET and F#.</li>
+                        <li>Secure, robust execution model with built‑in exception handling.</li>
+                        <li>Cross‑platform runtime using modern .NET (Windows, Linux, macOS) [web:3].</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>4. .NET Architecture</h3>
+                    <p>
+                        The .NET runtime hosts C# programs using the Common Language Runtime (CLR) and a unified
+                        Framework Class Library (FCL).
+                        The runtime handles compilation, memory, security, and exception dispatch.
+                    </p>
+                    <h3>4.1 Common Language Runtime (CLR)</h3>
+                    <ul>
+                        <li>Manages execution and memory for managed code.</li>
+                        <li>Performs garbage collection to free unused objects.</li>
+                        <li>Enforces security boundaries and type safety.</li>
+                        <li>Provides services like JIT compilation and exception handling.</li>
+                    </ul>
+                    <h3>4.2 Framework Class Library (FCL)</h3>
+                    <ul>
+                        <li>Contains reusable types for collections, files, networking, and UI.</li>
+                        <li>Provides APIs for databases, XML/JSON processing, and web services.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Basic Structure & Data Types -->
+        <section id="syntax" data-aos="fade-up">
+            <h2>5–7. Program Structure, Data Types, and Variables</h2>
+            <div class="two-column">
+                <div>
+                    <h3>5. Basic Structure of a C# Program</h3>
+                    <pre><code>// Hello World in C#
+using System;
+
+namespace SampleApp
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello, World!");
+        }
+    }
+}</code></pre>
+                    <p style="margin-top:0.6rem;">
+                        <code>using System;</code> imports core library classes, <code>namespace</code> organizes code,
+                        <code>class Program</code> defines behavior, and <code>Main()</code> is the entry point executed
+                        by the runtime [web:38].
+                    </p>
+                    <p>
+                        Every C# statement ends with a semicolon, and blocks of code are grouped using curly braces,
+                        forming a clear and consistent program structure.
+                    </p>
+                </div>
+                <div>
+                    <h3>6. Data Types in C#</h3>
+                    <p>
+                        C# divides types into value types and reference types. Value types hold data directly on the
+                        stack, while reference types store references to data on the managed heap [web:3][web:38].
+                    </p>
+                    <h3>6.1 Value Types</h3>
+                    <ul>
+                        <li><code>int</code> – integer numbers.</li>
+                        <li><code>float</code>, <code>double</code> – floating‑point numbers.</li>
+                        <li><code>char</code> – single Unicode character.</li>
+                        <li><code>bool</code> – true or false values.</li>
+                    </ul>
+                    <h3>6.2 Reference Types</h3>
+                    <ul>
+                        <li><code>string</code> – sequence of characters.</li>
+                        <li>arrays – fixed‑size collections of elements.</li>
+                        <li>classes – custom reference types.</li>
+                        <li><code>object</code> – base type for all other types.</li>
+                    </ul>
+
+                    <h3>7. Variables and Constants</h3>
+                    <p>Variables store data that can change; constants store data that must remain fixed during program
+                        execution.</p>
+                    <pre><code>int age = 20;
+const float PI = 3.14f;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Operators and Control Statements -->
+        <section id="control" data-aos="fade-right">
+            <h2>8–9. Operators and Control Statements</h2>
+            <div class="section-grid">
+                <div>
+                    <h3>8. Operators in C#</h3>
+                    <ul>
+                        <li>Arithmetic: <code>+ - * / %</code> to perform calculations.</li>
+                        <li>Relational: <code>== != &gt; &lt; &gt;= &lt;=</code> to compare values.</li>
+                        <li>Logical: <code>&amp;&amp; || !</code> to combine boolean conditions.</li>
+                        <li>Assignment: <code>= += -= *= /=</code> to assign and update variables.</li>
+                        <li>Unary: operators like <code>++</code> and <code>--</code> to adjust values.</li>
+                        <li>Conditional (ternary): <code>condition ? value1 : value2</code> for concise decisions.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>9. Control Statements</h3>
+                    <h4 style="font-size:0.9rem; margin-top:0.4rem;">9.1 Conditional Statements</h4>
+                    <ul>
+                        <li><code>if</code>, <code>if‑else</code> – branch based on boolean expressions.</li>
+                        <li><code>switch</code> – choose among multiple constant values.</li>
+                    </ul>
+                    <h4 style="font-size:0.9rem; margin-top:0.7rem;">9.2 Looping Statements</h4>
+                    <ul>
+                        <li><code>for</code> – execute a block a specific number of times.</li>
+                        <li><code>while</code>, <code>do‑while</code> – repeat while a condition is true.</li>
+                        <li><code>foreach</code> – iterate over elements in a collection, such as an array or list.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- OOP & Exception Handling -->
+        <section id="oop" data-aos="fade-left">
+            <h2>10–12. OOP Concepts and Exception Handling</h2>
+            <div class="two-column">
+                <div>
+                    <h3>10. & 11. Object‑Oriented Programming (OOP)</h3>
+                    <p>
+                        C# is fundamentally object‑oriented, supporting encapsulation, inheritance, and polymorphism to
+                        build modular and reusable code [web:3][web:38].
+                    </p>
+                    <ul>
+                        <li><strong>Class & Object:</strong> A class is a blueprint; an object is an instance of t.</li>
+                        <li><strong>Inheritance:</strong> Classes can inherit members from a base class.</li>
+                        <li><strong>Polymorphism:</strong> Methods can behave differently based on the object type.</li>
+                        <li><strong>Encapsulation:</strong> Data is hidden and accessed via public methods or
+                            properties.
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>12. Exception Handling</h3>
+                    <p>
+                        Exceptions are runtime errors. C# uses <code>try‑catch‑finally</code> blocks to handle errors
+                        gracefully without crashing the application.
+                    </p>
+                    <pre><code>try
+{
+    int x = 10 / 0;
+}
+catch (DivideByZeroException e)
+{
+    Console.WriteLine("Error: " + e.Message);
+}
+finally
+{
+    Console.WriteLine("Cleanup code here.");
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Applications & Future -->
+        <section id="applications" data-aos="fade-up">
+            <h2>13–15. Applications and Conclusion</h2>
+            <div class="section-grid">
+                <div>
+                    <h3>13. Applications of C#</h3>
+                    <ul>
+                        <li><strong>Desktop:</strong> Windows Forms, WPF apps.</li>
+                        <li><strong>Web:</strong> ASP.NET Core for dynamic websites and APIs.</li>
+                        <li><strong>Mobile:</strong> Xamarin and .NET MAUI for iOS/Android apps.</li>
+                        <li><strong>Games:</strong> Unity game engine scripting.</li>
+                        <li><strong>Cloud:</strong> Azure services and microservices.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>14. Conclusion</h3>
+                    <p>
+                        C# is a powerful, versatile language that continues to evolve. Its strong typing, rich standard
+                        library, and active community make it an excellent choice for modern software development.
+                    </p>
+                    <h3 style="margin-top:1rem;">15. References</h3>
+                    <ul class="references" id="references" style="font-size:0.85rem; color:#a6aed6;">
+                        <li>[web:3] Microsoft Docs – Introduction to the C# Language and the .NET Framework.</li>
+                        <li>[web:38] W3Schools – C# Tutorial (Syntax, Variables, Classes).</li>
+                        <li>[web:12] GeeksforGeeks – C# Programming Language Details.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 C# Seminar Report. Designed for Learning.</p>
+        <p>
+            <a href="https://github.com/TGB-DJ" target="_blank">View on GitHub</a> |
+            <a href="https://www.linkedin.com/in/chirenjeevi-dj" target="_blank">Connect on LinkedIn</a>
+        </p>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- GSAP Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+
+    <!-- AOS Scroll Animation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <!-- Vanilla Tilt 3D Effect -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+    <!-- Main Logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>
